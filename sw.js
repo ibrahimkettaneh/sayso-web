@@ -1,6 +1,6 @@
 // Keeps Sayso working with the internet off, once it has been opened online.
-// scripts/build-web.sh stamps CACHE with a fingerprint of the build.
-const CACHE = "sayso-88806714192a";
+// The build (web/vite.config.mts) stamps CACHE with a fingerprint of the files.
+const CACHE = "sayso-e0db73493999";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
